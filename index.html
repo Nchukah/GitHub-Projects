@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+
+  <title>Frontend Mentor | Product list with cart</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+6
+<body>
+  <div class="card">
+    <div class="entire">
+      <div class="screen">
+        <div class="header">
+          <h1>Desserts</h1>
+        </div>
+        <div class="container">
+          <div>
+            <img class="food" src="./assets/images/image 1.jpg" alt="waffle with berries" />
+            
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name"> Waffle</p>
+            <p class="product-details">Waffle with Berries</p>
+            <p class="product-price">$6.50</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 2.jpg" alt="vanilla bean" />
+           
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name"> Crème Brûlée </p>
+            <p class="product-details">Vanilla Bean Crème Brûlée</p>
+             <p class="product-price">$7.00</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 3.jpg" alt="macaron mix of five" />
+           
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name">Macaron</p>
+            <p class="product-details">Macaron Mix of Five</p>
+            <p class="product-price">$8.00</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 4.jpg" alt="tiramisu" />
+            
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="" />
+              Add to Cart
+            </button>
+            <p class="product-name">Tiramisu</p>
+            <p class="product-details">Classic Tiramisu</p>
+             <p class="product-price">$5.50</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 5.jpg" alt="baklava" />
+           
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name">Baklava</p>
+            <p class="product-details">Pistachio Baklava</p>
+             <p class="product-price">$4.00</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 6.jpg" alt="lemon meringue" />
+           
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="" />
+              Add to Cart
+            </button>
+            <p class="product-name">Pie</p>
+            <p class="product-details">Lemon Meringue Pie</p>
+             <p class="product-price">$5.00</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 7.jpg" alt="red velvet cake" />
+          
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name">Cake</p>
+            <p class="product-details">Red Velvet Cake</p>
+             <p class="product-price">$4.50</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 8.jpg" alt="salted caramel" />
+           
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+            <p class="product-name">Brownie</p>
+            <p class="product-details">Salted Caramel Brownie</p>
+            <p class="product-price">$5.50</p>
+          </div>
+
+          <div>
+            <img class="food" src="./assets/images/image 9.jpg" alt="panna cotta" />
+            
+            <button class="btn">
+              <img class="icon" src="./assets/images/icon-add-to-cart.svg" alt="cart icon" />
+              Add to Cart
+            </button>
+           <p class="product-name">Panna Cotta</p>
+            <p class="product-details">Vanilla Panna Cotta</p>
+            <p class="product-price">$6.50</p>
+          </div>
+        </div>
+      </div>
+
+<!-- left items -->
+      <div class="cart_card">
+        <h1 class="cart_title">Your Cart (3)</h1>
+        <!-- Cart items-->
+        <div class="cart_item">
+          <div class="item_info">
+            <p class="product_name">Classic Tiramisu</p>
+            <p class="product_pricing">1x <span class="price">@ $5.50</span> <span class="subtotal">$5.50</span></p>
+          </div>
+          <button class="remove_item">
+            <img src="./assets/images/icon-remove-item.svg" alt="remove item from cart">
+          </button>
+        </div>
+
+        <div class="cart_item">
+          <div class="item_info">
+            <p class="product_name">Vanilla Bean Creme Brullee</p>
+            <p class="product_pricing">4x <span class="price">@ $7.00</span> <span class="subtotal">$28.00</span>
+            </p>
+          </div>
+          <button class="remove_item">
+            <img src="./assets/images/icon-remove-item.svg" alt="">
+          </button>
+        </div>
+
+        <div class="cart_item">
+          <div class="item_info">
+            <p class="product_name">Vanilla Panna Cotta</p>
+            <p class="product_pricing">2x <span class="price">@ $6.50</span> <span class="subtotal">$13.00</span>
+            </p>
+          </div>
+          <button class="remove_item">
+            <img src="./assets/images/icon-remove-item.svg" alt="">
+          </button>
+        </div>
+
+
+        <!-- <total section. -->
+        <div class="order-summary">
+          <span class="total_label">Order Total</span>
+          <span class="total_amount">$46.50</span>
+        </div>
+
+        <div class="carbon-neutral">
+          <button class="neutral-btn"><img src="./assets/images/icon-carbon-neutral.svg" alt="">
+            <span>This is a </span> <strong class="place"> carbon-neutral</strong><span>delivery</span></button>
+        </div>
+        <button class="confirm_btn">Confirm Order</button>
+            </div>
+          </div>
+
+      </div>
+   </div>
+  </div>
+</body>
+
+</html>
